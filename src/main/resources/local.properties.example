@@ -1,0 +1,2 @@
+spring.datasource.password=your_postgres_password
+jwt.secret=a-long-random-text-of-at-least-32-characters
